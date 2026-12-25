@@ -1,16 +1,19 @@
-## Hi there 👋
+# Mahmoud Soliman
 
-<!--
-**Mahmoud-Soliman-1/Mahmoud-Soliman-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | Reporting & Data Quality**
 
-Here are some ideas to get you started:
+Computer Science graduate from Mansoura University (2025). Currently a Planning Specialist for BOM and data management at Swiss Garments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I maintain 200-300 BOMs a season and work with about 10,000-row Excel sheets. My tools include Python, SQL, Power BI, Excel, and Tableau.
+
+## Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat) ![Power%20BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=111111) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+
+## Featured projects
+
+- **[Marketing Analysis](https://github.com/Mahmoud-Soliman-1/Marketing-Analysis)**: Power BI and SQL dashboard; conversion was 11.6% in 2023, 8.5% in 2024, and 8.6% in 2025, with an average customer rating of 3.69.
+- **[AI and Data Job Market Analysis](https://github.com/Mahmoud-Soliman-1/AI-and-Data-Job-Market-Analysis)**: Python and Power BI analysis of 4,248 cleaned salary records; the saved log-salary regression reports test R-squared of 0.536.
+- **[COVID-19 SQL and Tableau Analysis](https://github.com/Mahmoud-Soliman-1/Data-Analyst-portfolio-project)**: Uses two 85,171-row country/date tables for a Tableau dashboard of cases, deaths, and vaccination coverage.
+
+[LinkedIn](https://www.linkedin.com/in/mahmoud-soliman0110)
