@@ -19,9 +19,9 @@ Planning Specialist for BOM and data management at Swiss Garments, and Data Anal
 
 ## Featured projects
 
-- **[Marketing Analysis](https://github.com/Mahmoud-Soliman-1/Marketing-Analysis)**: Power BI and SQL dashboard; conversion was 11.6% in 2023, 8.5% in 2024, and 8.6% in 2025, with an average customer rating of 3.69.
-- **[AI and Data Job Market Analysis](https://github.com/Mahmoud-Soliman-1/AI-and-Data-Job-Market-Analysis)**: Python and Power BI analysis of 4,248 cleaned salary records; the saved log-salary regression reports test R-squared of 0.536.
-- **[COVID-19 SQL and Tableau Analysis](https://github.com/Mahmoud-Soliman-1/Data-Analyst-portfolio-project)**: Uses two 85,171-row country/date tables for a Tableau dashboard of cases, deaths, and vaccination coverage.
+- **[AI & Data Job Market Analysis](https://github.com/Mahmoud-Soliman-1/AI-and-Data-Job-Market-Analysis)**: Python and Power BI analysis of 4,248 cleaned salary records; the saved log-salary regression reports test R-squared of 0.536.
+- **[Marketing Campaign Analysis](https://github.com/Mahmoud-Soliman-1/Marketing-Analysis)**: Power BI and SQL dashboard; conversion was 11.6% in 2023, 8.5% in 2024, and 8.6% in 2025, with an average customer rating of 3.69.
+- **[Drug Type Classification](https://github.com/Mahmoud-Soliman-1/Drug_Classification)**: Compared five scikit-learn models on 200 records; the saved 50-row test split reports 98% accuracy for Decision Tree, Random Forest, and SVC.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mahmoud-soliman0110">
