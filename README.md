@@ -1,7 +1,7 @@
 <h1 align="center">Mahmoud Soliman</h1>
 <p align="center"><strong>Data Analyst | Reporting &amp; Data Quality</strong></p>
 
-Computer Science graduate from Mansoura University (2025), currently working in BOM and data management and building practical data-analysis skills.
+Computer Science graduate from Mansoura University (2025).
 
 ## Currently
 
