@@ -1,10 +1,17 @@
-# Mahmoud Soliman
+<h1 align="center">Mahmoud Soliman</h1>
+<p align="center"><strong>Data Analyst | Reporting &amp; Data Quality</strong></p>
 
-**Data Analyst | Reporting & Data Quality**
+Computer Science graduate from Mansoura University (2025), currently working in BOM and data management and building practical data-analysis skills.
 
-Computer Science graduate from Mansoura University (2025). Currently a Planning Specialist for BOM and data management at Swiss Garments.
+## Currently
 
-I maintain 200-300 BOMs a season and work with about 10,000-row Excel sheets. My tools include Python, SQL, Power BI, Excel, and Tableau.
+Planning Specialist for BOM and data management at Swiss Garments, and Data Analyst Intern at Primeor Solutions. Building practical SQL and Power BI skills for interviews. Seeking a junior Data Analyst, Reporting Analyst, or Data Quality Analyst role.
+
+## What I do
+
+- Clean and validate operational and analytical data.
+- Build reports and dashboards.
+- Analyze data with Python and SQL.
 
 ## Skills
 
@@ -16,4 +23,8 @@ I maintain 200-300 BOMs a season and work with about 10,000-row Excel sheets. My
 - **[AI and Data Job Market Analysis](https://github.com/Mahmoud-Soliman-1/AI-and-Data-Job-Market-Analysis)**: Python and Power BI analysis of 4,248 cleaned salary records; the saved log-salary regression reports test R-squared of 0.536.
 - **[COVID-19 SQL and Tableau Analysis](https://github.com/Mahmoud-Soliman-1/Data-Analyst-portfolio-project)**: Uses two 85,171-row country/date tables for a Tableau dashboard of cases, deaths, and vaccination coverage.
 
-[LinkedIn](https://www.linkedin.com/in/mahmoud-soliman0110)
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahmoud-soliman0110">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
